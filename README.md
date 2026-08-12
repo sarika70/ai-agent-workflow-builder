@@ -88,7 +88,7 @@ An AI-powered workflow automation system that allows users to execute multi-step
 
 └─────────────────────────────┘
 
-🔄 Example Workflow
+ Example Workflow
 
 
 
